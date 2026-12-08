@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+description: "CV of Sean De Marco – scientific machine learning researcher at Imperial College London: education, research projects and experience."
 permalink: /cv/
 author_profile: true
 redirect_from:
@@ -13,12 +14,12 @@ redirect_from:
 
 **Scientific Machine Learning Researcher · Mechanical Engineer · Fluid Dynamicist**
 
-[Email](sean.de-marco24@imperial.ac.uk])  
-[GitHub](https://github.com/SeanDeMarco) · [LinkedIn](https://linkedin.com/in/sean-de-marco/)
+[Email](mailto:sean.de-marco24@imperial.ac.uk)  
+[GitHub](https://github.com/SeanDeMarco) · [LinkedIn](https://www.linkedin.com/in/sean-de-marco/) · [OpenReview](https://openreview.net/profile?id=~Sean_De_Marco1) · [Google Scholar](https://scholar.google.com/citations?user=mYjiwKwAAAAJ)
 
 ## Summary
 
-Scientific machine learning researcher with a background in mechancial engineering and computational aeronautics. Interested in developing mathematical and computational methods for scientific modelling, with particular emphasis on numerical methods, physics-informed machine learning and complex dynamical systems.
+Scientific machine learning researcher with a background in mechanical engineering and computational aeronautics. Interested in developing mathematical and computational methods for scientific modelling, with particular emphasis on numerical methods, physics-informed machine learning and complex dynamical systems.
 
 ## Research Interests
 
@@ -41,7 +42,7 @@ University of Malta
 
 ## Some Research Projects
 
-**Convergence and Improves Accuracy in Domain-Decomposed Physics-Informed Neural Networks**
+**Convergence and Improved Accuracy in Domain-Decomposed Physics-Informed Neural Networks**
 *Representations for Physical Sciences Workshop · NeurIPS 2026 Workshop*
 
 More on this coming shortly :D

@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Main Page"
+title                    : "Sean De Marco"
 title_separator          : "-"
 name                     : &name "Sean De Marco"
-description              : &description "Sean De Marco's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Sean De Marco – PhD researcher at Imperial College London working on scientific machine learning, numerical methods and physics-informed ML for PDEs."
 url                      : https://seandemarco.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "SeanDeMarco/seandemarco.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,18 +24,43 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png.jpg"
-  name             : "Sean De marco"
-  pronouns         : # example: "she/her"  
-  bio              : "Useful Links"
+  name             : "Sean De Marco"
+  pronouns         : # example: "she/her"
+  bio              : "PhD researcher in Scientific Machine Learning"
   location         : #
   employer         : "Imperial College London"
   uri              : "https://scalable-sciml-lab.org"
-  email            : "sean.de-marco24@imperial.ac.uk" 
+  email            : "sean.de-marco24@imperial.ac.uk"
+
+  # Structured data (schema.org Person) for search engines – see _includes/seo.html
+  jobtitle         : "PhD Researcher in Scientific Machine Learning"
+  affiliations:
+    - "@type": "Organization"
+      name: "Imperial College London"
+      url: "https://www.imperial.ac.uk"
+    - "@type": "Organization"
+      name: "Scalable Scientific Machine Learning Lab"
+      url: "https://scalable-sciml-lab.org"
+  alumni:
+    - "@type": "CollegeOrUniversity"
+      name: "Imperial College London"
+      url: "https://www.imperial.ac.uk"
+    - "@type": "CollegeOrUniversity"
+      name: "University of Malta"
+      url: "https://www.um.edu.mt"
+  knows_about:
+    - "Scientific Machine Learning"
+    - "Physics-Informed Neural Networks"
+    - "Numerical Methods for PDEs"
+    - "Finite Element Methods"
+    - "Domain Decomposition"
+    - "Computational Fluid Dynamics"
 
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?hl=en&authuser=1&user=mYjiwKwAAAAJ"
+  googlescholar    : "https://scholar.google.com/citations?user=mYjiwKwAAAAJ"
+  openreview       : "https://openreview.net/profile?id=~Sean_De_Marco1"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : #"https://orcid.org/yourorcidurl"
@@ -66,7 +91,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "sean-de-marco"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -92,7 +117,7 @@ publication_category:
     title: 'Conference Papers'
 
 # Site Settings
-teaser                   :  # filename of teaser fallback teaser image placed in /images/ for social media previews
+teaser                   : "profile.png.jpg" # filename of teaser fallback teaser image placed in /images/ for social media previews
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
 future                   : true
@@ -143,14 +168,18 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Social media default site image
-og_description           :  # Social media default site image description
+og_image                 : "profile.png.jpg" # Social media default site image (in /images/)
+og_description           : *description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
+  type                   : Person
   name                   : # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://www.linkedin.com/in/sean-de-marco/"
+    - "https://github.com/SeanDeMarco"
+    - "https://openreview.net/profile?id=~Sean_De_Marco1"
+    - "https://scholar.google.com/citations?user=mYjiwKwAAAAJ"
 
 
 # Analytics
